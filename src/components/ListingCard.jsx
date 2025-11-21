@@ -1,4 +1,3 @@
-```javascript
 import React, { useState } from 'react';
 import './ListingCard.css';
 
@@ -15,17 +14,17 @@ const ListingCard = ({ data }) => {
     <div className="listing-card group">
       <div className="image-container">
         <img src={data.image} alt={data.location} className="listing-image" />
-        <button 
-            className="favorite-button" 
+        <button
+            className="favorite-button"
             onClick={toggleFavorite}
             aria-label={isFavorite ? "Remove from favorites" : "Add to favorites"}
         >
-          <svg 
-            viewBox="0 0 32 32" 
-            xmlns="http://www.w3.org/2000/svg" 
+          <svg
+            viewBox="0 0 32 32"
+            xmlns="http://www.w3.org/2000/svg"
             className={isFavorite ? "heart-icon active" : "heart-icon"}
-            aria-hidden="true" 
-            role="presentation" 
+            aria-hidden="true"
+            role="presentation"
             focusable="false"
           >
             <path d="M16 28c7-4.73 14-10 14-17a6.98 6.98 0 0 0-7-7c-1.8 0-3.58.68-4.95 2.05L16 8.1l-2.05-2.05a6.98 6.98 0 0 0-9.9 0A6.98 6.98 0 0 0 2 11c0 7 7 12.27 14 17z"></path>
@@ -56,4 +55,3 @@ const ListingCard = ({ data }) => {
 };
 
 export default ListingCard;
-```
